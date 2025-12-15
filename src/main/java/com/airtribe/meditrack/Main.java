@@ -14,6 +14,8 @@ public class Main {
         System.out.println("=== MediTrack System Demo with Auto IDs ===\n");
 
         // Initialize services
+
+        
         DoctorService doctorService = new DoctorService();
         PatientService patientService = new PatientService();
         AppointmentService appointmentService = new AppointmentService();
